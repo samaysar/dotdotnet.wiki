@@ -17,7 +17,7 @@ Naming convention of these methods make sure that code stays highly readable. In
 ## String.T variants
 Before we look are those methods, first let's see if we would like to write following program:
 
-**"Create a function which accepts a string, parses it as `DateTime`, if fails returns 12 Jan, 2000 as value"**
+**"Create a function that accepts a string, parses it as `DateTime`, if parsing fails returns 12 Jan, 2000 as value"**
 
 To write such a simple program, we might need to consider `null` values, perform unit testing, maintain it throughout the project lifetime and so on... The interesting thing is we need to spend time writing it! It means during that time we CANNOT do something else! Furthermore, such parsing requirements are SELDOM project specific; so if you missed packetized it you need to reinvent the wheel again.
 
