@@ -5,7 +5,7 @@ A power set of extension methods to increase developement productivity and allow
 * On one hand, contains tons of methods on string, ValueType, Stream related to parsing (.TryTo, .To, .Trim etc), efficient transformation (.Transform, .To/.From etc)...
 * On the other hand, proposes single liner statements to throw useful Exception (.ThrowIf, .ThrowIfNot, and other .Throw variants)...
 
-Features:
+Features ([DevFast WIKI](https://github.com/samaysar/dotdotnet/wiki/DevFast)):
 * Methods are carefully named to bring code readability
 * Turns most of the quotidian codes in one-liner
 * Method chaining is all the way
