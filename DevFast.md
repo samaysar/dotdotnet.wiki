@@ -27,5 +27,5 @@ Following are available methods on string:
 * .Trim variants => string `trim` specific methods
 * .Throw variants => Exception throwing methods when string satisfies certain conditions.
 * .ToBase64 variants => `Base64` string conversion methods
-* .Transform variants => String transformation methods (Base64 is a special case)
+* .Transform variants => String transformation methods (`Base64` is a special case)
 
