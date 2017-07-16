@@ -3,7 +3,7 @@
 ### Detailed DevFast [Wiki](https://github.com/samaysar/dotdotnet/wiki/DevFast)
 ### Get NuGet package [here](https://www.nuget.org/packages/Dot.Net.DevFast)
 
-A power set of extension methods to increase developement productivity and allows you to write code faster and with confidence. It, as v1:
+An easy to use, yet powerful, set of extension methods to increase development productivity and allows you to write code faster and with confidence. It, as v1:
 * On one hand, contains tons of methods on string, ValueType, Stream related to parsing (.TryTo, .To, .Trim etc), efficient transformation (.Transform, .To/.From etc)...
 * On the other hand, proposes single liner statements to throw useful Exception (.ThrowIf, .ThrowIfNot, and other .Throw variants)...
 
