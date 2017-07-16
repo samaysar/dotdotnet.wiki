@@ -1,6 +1,12 @@
 ### Simplest way to understand what this lib can do for you is to:
 * Reference it in your project
-* Take a string and type `.T`
+* Take a string and type `.T` to find possible extensions
+
+* [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
+* [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
+* [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#namespace-structure)
+
+## Hello World
 
 DevFast stands for "Develop Fast" without compromising the code quality with extensive XML documentation. This library features set of simple to use extension methods any programmer requires almost all the time.
 
