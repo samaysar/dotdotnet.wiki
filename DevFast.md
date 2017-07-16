@@ -13,5 +13,5 @@ To write such a simple program, we might need to consider `null` values, perform
 
 On the other hand, what if you can do all this in one-liner code? With DevFast added as reference, this code is as simple as:
 
-`"123".ToOrDefault(new DateTime(2000, 1, 12)).ToString("dd MMM, yyyy")` 
+`**myStringValue.ToOrDefault(new DateTime(2000, 1, 12)).ToString("dd MMM, yyyy")**` 
 (please check XML Docs on the method for detailed info)
