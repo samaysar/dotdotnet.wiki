@@ -2,9 +2,8 @@
 * Reference it in your project
 * Take a string and type `.T`
 
-DevFast stands for "Develop Fast" without compromising the code quality. This library features set of simple to use extension methods any programmer requires almost all the time.
-Naming convention of these methods make sure that code stays highly readable. In the v1, we cover simple extension methods on `string`, `ValueTypes`, `stream` and more... 
-Let's have a look:
+DevFast stands for "Develop Fast" without compromising the code quality with extensive XML documentation. This library features set of simple to use extension methods any programmer requires almost all the time.
+Naming convention of these methods make sure that code stays highly readable. In the v1, we cover simple extension methods on `string`, `ValueTypes`, `stream` and more... Let's have a look.
 
 ## String.T variants
 Before we look are those methods, first let's see if we would like to write following program:
@@ -14,4 +13,5 @@ To write such a simple program, we might need to consider `null` values, perform
 
 On the other hand, what if you can do all this in one-liner code? With DevFast added as reference, this code is as simple as:
 
-`"123".ToOrDefault(new DateTime(2000, 1, 12)).ToString("dd MMM, yyyy")` (XML Docs shows detailed info)
+`"123".ToOrDefault(new DateTime(2000, 1, 12)).ToString("dd MMM, yyyy")` 
+(please check XML Docs on the method for detailed info)
