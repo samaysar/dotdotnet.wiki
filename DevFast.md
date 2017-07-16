@@ -18,3 +18,14 @@ On the other hand, what if you can do all this in one-liner code? With DevFast a
     myString.ToOrDefault(new DateTime(2000, 1, 12));
 
 (please check XML Docs on the method for detailed info)
+
+Following are available methods on string:
+
+* .TryTo => string parsing to `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc
+* .ToOrDefault => string parsing to `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc with given default value
+* .To variants => string parsing to `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc. Throws Exception when parsing fails.
+* .Trim variants => string `trim` specific methods
+* .Throw variants => Exception throwing methods when string satisfies certain conditions.
+* .ToBase64 variants => `Base64` string conversion methods
+* .Transform variants => String transformation methods (Base64 is a special case)
+
