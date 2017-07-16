@@ -2,6 +2,8 @@
 * Reference it in your project
 * Take a string and type `.T` to find possible extensions
 
+# DevFast
+
 * [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
 * [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#namespace-structure)
@@ -35,3 +37,4 @@ Following are available methods on string:
 * .ToBase64 variants => `Base64` string conversion methods
 * .Transform variants => String transformation methods (`Base64` is a special case)
 
+## .Throw variants
