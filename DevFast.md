@@ -6,7 +6,7 @@
 
 * [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
-* [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#namespace-structure)
+* [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
 
 ## Hello World
 
