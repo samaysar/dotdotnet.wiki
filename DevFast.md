@@ -2,7 +2,7 @@
 * Reference it in your project
 * Take a string and type `.T` to find possible extensions
 
-# DevFast
+# DevFast ([NuGet](https://www.nuget.org/packages/Dot.Net.DevFast))
 
 * [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
