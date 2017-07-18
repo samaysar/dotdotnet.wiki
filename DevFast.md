@@ -31,10 +31,20 @@ Following are available methods on string:
 
 * .TryTo => string parsing to `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc
 * .ToOrDefault => string parsing to `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc with given default value
-* .To variants => string parsing to `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc. Throws Exception when parsing fails.
+* .To variants => string parsing to 'FileInfo', `DirectoryInfo`, `bool`,`int`,`long`,`decimal`,`DateTime`,`Enum`,`Type` etc. Throws Exception when parsing fails.
 * .Trim variants => string `trim` specific methods
 * .Throw variants => Exception throwing methods when string satisfies certain conditions.
 * .ToBase64 / .FromBase64 variants => `Base64` string conversion methods
 * .Transform variants => String transformation methods (`Base64` is a special case)
 
 ## .Throw variants
+* .ThrowIf / .ThrowIfNot => on bool. throws when true (ThrowIf) or false (ThrowIfNot). Though might look trivial but very powerful. Almost all other Throws fallbacks on it.
+* .ThrowIfNull => On any `T` which is `class` (ReferenceType).
+* .ThrowIfNullOrEmpty => On any `T` which is `ICollection` (`Array`, `List` etc).
+* .ThrowOnMiss => On Dictionary / Collections type. When supplied Key / valye is not in it.
+* .ThrowIfZero / .ThrowIfNotZero => as the name suggests (int / long)
+* .ThrowIfEqual / .ThrowIfNotEqual => Any `T` which is `IEquatable`
+* .ThrowIfLess / .ThrowIfGreater => Any `T` which is `IComparable'
+* .ThrowIfBounded / .ThrowIfNotBounded => Any `T` which is `IComparable'
+
+## Extensions on Stream
