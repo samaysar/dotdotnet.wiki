@@ -8,6 +8,7 @@
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
 * [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
 * [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#tobase64-variants)
+* [.Transform variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#transform-variants)
 
 ## Hello World
 
