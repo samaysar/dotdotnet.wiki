@@ -7,6 +7,7 @@
 * [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
 * [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
+* [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#extensions-on-stream)
 
 ## Hello World
 
@@ -47,4 +48,5 @@ Following are available methods on string:
 * .ThrowIfLess / .ThrowIfGreater => Any `T` which is `IComparable'
 * .ThrowIfBounded / .ThrowIfNotBounded => Any `T` which is `IComparable'
 
-## Extensions on Stream
+## .ToBase64 variants
+* .
