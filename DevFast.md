@@ -7,7 +7,7 @@
 * [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
 * [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
-* [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#extensions-on-stream)
+* [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#tobase64-variants)
 
 ## Hello World
 
@@ -43,10 +43,16 @@ Following are available methods on string:
 * .ThrowIfNull => On any `T` which is `class` (ReferenceType).
 * .ThrowIfNullOrEmpty => On any `T` which is `ICollection` (`Array`, `List` etc).
 * .ThrowOnMiss => On Dictionary / Collections type. When supplied Key / valye is not in it.
-* .ThrowIfZero / .ThrowIfNotZero => as the name suggests (int / long)
+* .ThrowIfZero / .ThrowIfNotZero => as the name suggests (`int `/ `long`)
 * .ThrowIfEqual / .ThrowIfNotEqual => Any `T` which is `IEquatable`
 * .ThrowIfLess / .ThrowIfGreater => Any `T` which is `IComparable'
 * .ThrowIfBounded / .ThrowIfNotBounded => Any `T` which is `IComparable'
 
 ## .ToBase64 variants
-* .
+* .ToBase64 / .FromBase64 => on `string`, `byte[]`, `ArraySegment<byte>`
+* .ToBase64Async/ .FromBase64Async => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, 'Stream'
+
+## .Transform variants
+* TransformAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, 'Stream'
+
+More to come in next releases... let us know your requirements, on the way we'll prioritize those. Thanks!
