@@ -8,7 +8,7 @@
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
 * [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
 * [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#tobase64-variants)
-* [.Transform variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#transform-variants)
+* [Miscellaneous Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#miscellaneous-methods)
 
 ## Hello World
 
@@ -53,7 +53,9 @@ Following are available methods on string:
 * .ToBase64 / .FromBase64 => on `string`, `byte[]`, `ArraySegment<byte>`
 * .ToBase64Async/ .FromBase64Async => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream`
 
-## .Transform variants
-* TransformAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream`
+## Miscellaneous Methods
+* .TransformAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform various `Crypto` transformations
+* .CreateFileInfo => on `DirectoryInfo` to create `FileInfo` object.
+* .CreateBytes => on `ArraySegment<byte>` to create `byte[]`
 
 More to come in next releases... let us know your requirements, on the way we'll prioritize those. Thanks!
