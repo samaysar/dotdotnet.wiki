@@ -40,7 +40,7 @@ Following are available methods on string:
 * .Transform variants => String transformation methods (`Base64` is a special case)
 
 Below picture shows some sample use cases:
-!(stringvar)[https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/StringVariants.png]
+![stringvar](https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/StringVariants.png)
 
 ## .Throw variants
 * .ThrowIf / .ThrowIfNot => on bool. throws when true (ThrowIf) or false (ThrowIfNot). Though might look trivial but very powerful. Almost all other Throws fallbacks on it.
