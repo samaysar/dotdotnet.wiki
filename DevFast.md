@@ -27,7 +27,8 @@ On the other hand, what if you can do all this in one-liner code? With DevFast a
 
     myString.ToOrDefault(new DateTime(2000, 1, 12));
 
-(please check XML Docs on the method for detailed info)
+Following picture shows some trivial comparison:
+![toordef](https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/ToOrDefault.png)
 
 Following are available methods on string:
 
