@@ -1,11 +1,9 @@
 ### Simplest way to understand what this lib can do for you is to:
 * Reference it in your project
 * Take a string and type `.T` to find possible extensions
-
 ***
-
 ### **Samples code of following PNG snapshots are available as [Dot.Net.DevFast.Sample](https://github.com/samaysar/dotdotnet/tree/develop/samples/Dot.Net.DevFast.Sample)**
-
+***
 # DevFast ([NuGet](https://www.nuget.org/packages/Dot.Net.DevFast))
 
 * [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
