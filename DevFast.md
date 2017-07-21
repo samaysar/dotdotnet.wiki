@@ -52,13 +52,22 @@ Below picture shows some sample use cases:
 * .ThrowIfLess / .ThrowIfGreater => Any `T` which is `IComparable`
 * .ThrowIfBounded / .ThrowIfNotBounded => Any `T` which is `IComparable`
 
+Below picture shows some sample use cases:
+![throwvar](https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/ThrowVariants.png)
+
 ## .ToBase64 variants
 * .ToBase64 / .FromBase64 => on `string`, `byte[]`, `ArraySegment<byte>`
 * .ToBase64Async/ .FromBase64Async => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream`
+
+Below picture shows some sample use cases:
+![base64var](https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/Base64.png)
 
 ## Miscellaneous Methods
 * .TransformAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform various `Crypto` transformations
 * .CreateFileInfo => on `DirectoryInfo` to create `FileInfo` object.
 * .CreateBytes => on `ArraySegment<byte>` to create `byte[]`
+
+Below picture shows some sample use cases:
+![transformvar](https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/Rijndael.png)
 
 More to come in next releases... let us know your requirements, on the way we'll prioritize those. Thanks!
