@@ -12,6 +12,7 @@
 * [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#tobase64-variants)
 * [Miscellaneous Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#miscellaneous-methods)
 * [JSON Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#json-methods)
+* [Compression Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#compression-methods)
 
 ## Hello World
 
@@ -75,8 +76,18 @@ Below picture shows some sample use cases:
 ![transformvar](https://github.com/samaysar/dotdotnet/blob/develop/Dot.Net.DevFast/Snaps/Rijndael.png)
 
 ## Json Methods
+
+For detailed usage, please see the article Simply DevFast!
+
 * .ToJson/.FromJson => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform JSON serialization/deserialization
 * .ToJsonArray/.FromJsonAsEnumerable => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform JSON serialization/deserialization based on generic `IEnumerable<T>`
 * .ToJsonArrayParallely/.FromJsonArrayParallely => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform JSON serialization/deserialization based on generic `BlockingCollection<T>` in order to realize parallel producer-consumer pattern.
+
+## Compression Methods
+
+For detailed usage, please see the article Simply DevFast!
+
+* .CompressAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform Deflate/GZip compression.
+* .DecompressXXXAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform Deflate/GZip decompression.
 
 More to come in next releases... let us know your requirements, on the way we'll prioritize those. Thanks!
