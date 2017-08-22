@@ -3,6 +3,8 @@
 * Take a string and type `.T` to find possible extensions
 ***
 ### **Sample codes of following PNG snapshots are available as [Dot.Net.DevFast.Sample](https://github.com/samaysar/dotdotnet/tree/develop/samples/Dot.Net.DevFast.Sample)**
+
+**Articles on the library can be found [HERE](https://www.codeproject.com/Tips/1197161/Simply-DevFast)**
 ***
 # DevFast ([NuGet](https://www.nuget.org/packages/Dot.Net.DevFast))
 
