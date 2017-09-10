@@ -4,7 +4,7 @@
 ***
 ### **Sample codes of following PNG snapshots are available as [Dot.Net.DevFast.Sample](https://github.com/samaysar/dotdotnet/tree/develop/samples/Dot.Net.DevFast.Sample)**
 
-### **Articles on the library can be found [HERE]((https://rawgit.com/samaysar/dotdotnet/develop/Dot.Net.DevFast/articles/SimplyDevFast.html))**
+### **Articles on the library can be found [HERE](https://rawgit.com/samaysar/dotdotnet/develop/Dot.Net.DevFast/articles/SimplyDevFast.html)**
 ***
 # DevFast ([NuGet](https://www.nuget.org/packages/Dot.Net.DevFast))
 
