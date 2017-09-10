@@ -79,7 +79,7 @@ Below picture shows some sample use cases:
 
 ## Json Methods
 
-For detailed usage, please see [Simply DevFast article series](https://www.codeproject.com/Articles/1199977/Simply-DevFast-Rendezvous-with-JSON)
+For detailed usage, please see [Simply DevFast article series](https://rawgit.com/samaysar/dotdotnet/develop/Dot.Net.DevFast/articles/RDV_JSON.html).
 
 * .ToJson/.FromJson => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform JSON serialization/deserialization
 * .ToJsonArray/.FromJsonAsEnumerable => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform JSON serialization/deserialization based on generic `IEnumerable<T>`
@@ -87,7 +87,7 @@ For detailed usage, please see [Simply DevFast article series](https://www.codep
 
 ## Compression Methods
 
-For detailed usage, please see [Simply DevFast article series](https://www.codeproject.com/Articles/1199977/Simply-DevFast-Rendezvous-with-JSON).
+For detailed usage, please see [Simply DevFast article series](https://rawgit.com/samaysar/dotdotnet/develop/Dot.Net.DevFast/articles/RDV_JSON.html).
 
 * .CompressAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform Deflate/GZip compression.
 * .DecompressXXXAsync => on `string`, `byte[]`, `ArraySegment<byte>`, `StringBuilder`, `Stream` to perform Deflate/GZip decompression.
