@@ -1,6 +1,6 @@
 ### Simplest way to understand what this lib can do for you is to:
 * Reference it in your project
-* Take a string and type `.T` to find possible extensions
+* Take a string and type `.T` to find possibilities
 ***
 ### **Sample codes of following PNG snapshots are available as [Dot.Net.DevFast.Sample](https://github.com/samaysar/dotdotnet/tree/develop/samples/Dot.Net.DevFast.Sample)**
 
@@ -8,7 +8,7 @@
 ***
 # DevFast ([NuGet](https://www.nuget.org/packages/Dot.Net.DevFast))
 
-* [Hello World](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-world)
+* [Hello DevFast](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-devfast)
 * [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
 * [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
 * [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#tobase64-variants)
@@ -16,9 +16,11 @@
 * [JSON Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#json-methods)
 * [Compression Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#compression-methods)
 
-## Hello World
+## Hello DevFast
 
-DevFast stands for "Develop Fast" without compromising the code quality. Library is equipped with extensive XML documentation. This library features set of simple to use extension methods any programmer requires almost all the time.
+DevFast is to create .Net program **in most declarative way**. 
+
+DevFast stands for "Develop Fast", without compromising the code quality. Library is equipped with extensive documentation and features set of, expressive & simplest to use, methods any programmer requires almost all the time.
 
 Naming convention of these methods make sure that code stays highly readable. In the v1, we cover simple extension methods on `string`, `ValueTypes`, `stream` and more... Let's have a look.
 
