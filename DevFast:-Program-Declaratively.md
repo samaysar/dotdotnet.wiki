@@ -8,13 +8,13 @@
 ***
 # DevFast ([NuGet](https://www.nuget.org/packages/Dot.Net.DevFast))
 
-* [Hello DevFast](https://github.com/samaysar/dotdotnet/wiki/DevFast#hello-devfast)
-* [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#stringt-variants)
-* [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#throw-variants)
-* [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast#tobase64-variants)
-* [Miscellaneous Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#miscellaneous-methods)
-* [JSON Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#json-methods)
-* [Compression Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast#compression-methods)
+* [Hello DevFast](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#hello-devfast)
+* [String.T variants](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#stringt-variants)
+* [.Throw variants](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#throw-variants)
+* [.ToBase64 variants](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#tobase64-variants)
+* [Miscellaneous Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#miscellaneous-methods)
+* [JSON Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#json-methods)
+* [Compression Methods](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively#compression-methods)
 
 ## Hello DevFast
 
