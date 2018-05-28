@@ -18,7 +18,7 @@
 
 ## Hello DevFast
 
-DevFast is to create .Net program **in most declarative way**. 
+**DevFast takes a mile to provide the most declarative way to program your C#.Net solutions.**
 
 DevFast stands for "Develop Fast", without compromising the code quality. Library is equipped with extensive documentation and features set of, expressive & simplest to use, methods any programmer requires almost all the time.
 
