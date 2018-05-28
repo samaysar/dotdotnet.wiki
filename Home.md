@@ -1,6 +1,6 @@
-## [DevFast (.T to begin with...)](https://github.com/samaysar/dotdotnet/wiki/DevFast)
+## [DevFast (.T to begin with...)](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively)
 
-### Detailed DevFast [Wiki](https://github.com/samaysar/dotdotnet/wiki/DevFast)
+### Detailed DevFast [Wiki](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively)
 ### Get NuGet package [here](https://www.nuget.org/packages/Dot.Net.DevFast)
 
 An easy to use, yet powerful, set of extension methods to increase development productivity and allows you to write code faster and with confidence. It, as v1:
