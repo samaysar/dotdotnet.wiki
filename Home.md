@@ -3,13 +3,11 @@
 ### Detailed DevFast [Wiki](https://github.com/samaysar/dotdotnet/wiki/DevFast:-Program-Declaratively)
 ### Get NuGet package [here](https://www.nuget.org/packages/Dot.Net.DevFast)
 
-An easy to use, yet powerful, set of extension methods to increase development productivity and allows you to write code faster and with confidence. It, as v1:
-* On one hand, contains tons of methods on string, ValueType, Stream related to parsing (.TryTo, .To, .Trim etc), efficient transformation (.Transform, .To/.From etc)...
-* On the other hand, proposes single liner statements to throw useful Exception (.ThrowIf, .ThrowIfNot, and other .Throw variants)...
+Library to program .Net solutions in most declarative way. DevFast as a library contains, simplest to use yet powerful, set of extensions to increase dev productivity. Use it with confidence, write robust and efficient codes. See also https://rawgit.com/samaysar/dotdotnet/develop/Dot.Net.DevFast/articles/SimplyDevFast.html for DevFast related Articles.
 
 Features:
-* Methods are carefully named to bring code readability
-* Turns most of the quotidian codes in one-liner
-* Method chaining is all the way
+* Expressive method naming
+* declarative one-liners
+* Method chaining all the way
 * Minimal boilerplate code
 * Extensively test covered
